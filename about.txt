@@ -1,0 +1,5 @@
+This project is for practicing git basics
+- commits
+- branches
+- pushing to github
+- merging
